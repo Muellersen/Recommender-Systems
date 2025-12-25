@@ -10,8 +10,8 @@ class Recommender:
         self.ratings = pd.read_csv('ml-latest-small/ratings.csv', low_memory=False)
         self.movies = pd.read_csv("ml-latest-small/movies.csv", low_memory=False)
         self.new_user = pd.read_csv("ml-latest-small/new.csv", low_memory=False)
-        self.animes = pd.read_csv("archiveAnime/anime.csv", low_memory=False)
-        self.anime_ratings = pd.read_csv("archiveAnime/rating.csv", low_memory=False)
+        # self.animes = pd.read_csv("archiveAnime/anime.csv", low_memory=False)
+        # self.anime_ratings = pd.read_csv("archiveAnime/rating.csv", low_memory=False)
     
     def create_new_user(self, userId: int, rated_movies: list):
         data = {"userId": [], "Id": [], "rating": []}
